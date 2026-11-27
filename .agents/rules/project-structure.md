@@ -4,7 +4,7 @@
 
 - `apps/`: Application packages.
     - `modmail-bot/`: Main Discord bot logic.
-- `.agent/rules/`: Agent context and rules.
+- `.agents/rules/`: Agent context and rules.
 - `.github/`: CI/CD Workflows.
 - `docs/`: Project documentation.
 - `scripts/`: Dev scripts.
