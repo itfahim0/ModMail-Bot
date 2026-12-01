@@ -30,7 +30,7 @@
 
 ```
 modmail-bot/
-├── .agent/                 # Agent context & rules
+├── .agents/                 # Agent context & rules
 ├── .github/                # CI/CD workflows
 ├── apps/
 │   └── modmail-bot/        # Main bot application

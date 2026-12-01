@@ -8,15 +8,15 @@ trigger: always_on
 
 ## Quick Reference
 
-- **Project Docs**: See `.agent/overview.md` for project description
-- **Architecture**: See `.agent/architecture.md` for system design
-- **Development**: See `.agent/development.md` for workflows
-- **Code Review**: See `.agent/code-review.md` for PR review process
-- **Roadmap**: See `.agent/roadmap.md` for improvement plans
+- **Project Docs**: See `.agents/overview.md` for project description
+- **Architecture**: See `.agents/architecture.md` for system design
+- **Development**: See `.agents/development.md` for workflows
+- **Code Review**: See `.agents/code-review.md` for PR review process
+- **Roadmap**: See `.agents/roadmap.md` for improvement plans
 
 ## File Organization
 
-The `.agent/` directory contains:
+The `.agents/` directory contains:
 
 - `overview.md` - Project overview and tech stack
 - `architecture.md` - Architectural details and patterns
@@ -51,7 +51,7 @@ The `.agent/` directory contains:
 
 ## Agent Behavior
 
-- Read all `.agent/*.md` files before making significant changes
+- Read all `.agents/*.md` files before making significant changes
 - Update documentation when architecture changes
 - Ask for clarification on ambiguous requirements
 - Suggest improvements but respect existing patterns
